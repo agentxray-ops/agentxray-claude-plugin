@@ -9,5 +9,21 @@
   },
   "license": "MIT",
   "homepage": "https://agentxray.ai/connect/claude",
-  "privacyPolicyUrl": "https://agentxray.ai/privacy"
+  "privacyPolicyUrl": "https://agentxray.ai/privacy",
+  "keywords": [
+    "amazon",
+    "amazon-seller",
+    "seller-central",
+    "amazon-ads",
+    "amazon-fba",
+    "amazon-ppc",
+    "ecommerce",
+    "profit",
+    "inventory",
+    "listings"
+  ],
+  "repository": "https://github.com/agentxray-ops/agentxray-claude-plugin",
+  "supportUrl": "https://agentxray.ai/support",
+  "documentationUrl": "https://agentxray.ai/connect/claude",
+  "termsOfServiceUrl": "https://agentxray.ai/terms"
 }
