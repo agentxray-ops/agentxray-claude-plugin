@@ -1,0 +1,15 @@
+{
+  "name": "agentxray",
+  "description": "AgentXray for Claude: Amazon Seller Central and Amazon Ads answers from your own data.",
+  "owner": {
+    "name": "AgentXray (Avanta Global EOOD)",
+    "url": "https://agentxray.ai"
+  },
+  "plugins": [
+    {
+      "name": "agentxray",
+      "source": "./plugins/agentxray",
+      "description": "Ask Claude about your Amazon store with numbers from your own Seller Central and Amazon Ads accounts: real profit, wasted ad spend, broken listings, restock timing."
+    }
+  ]
+}
