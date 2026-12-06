@@ -7,8 +7,8 @@
   },
   "plugins": [
     {
-      "name": "agentxray",
-      "source": "./plugins/agentxray",
+      "name": "agentxray-amazon-seller",
+      "source": "./plugins/agentxray-amazon-seller",
       "description": "Ask Claude about your Amazon store with numbers from your own Seller Central and Amazon Ads accounts: real profit, wasted ad spend, broken listings, restock timing."
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "name": "agentxray",
+  "name": "agentxray-amazon-seller",
   "displayName": "AgentXray — Amazon Seller Central & Ads",
   "version": "1.0.0",
   "description": "Ask Claude about your Amazon store with numbers from your own Seller Central and Amazon Ads accounts: real profit after fees and ads, wasted ad spend, broken listings, restock timing. Changes are drafts you approve in AgentXray.",
@@ -7,5 +7,7 @@
     "name": "AgentXray (Avanta Global EOOD)",
     "url": "https://agentxray.ai"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://agentxray.ai/connect/claude",
+  "privacyPolicyUrl": "https://agentxray.ai/privacy"
 }

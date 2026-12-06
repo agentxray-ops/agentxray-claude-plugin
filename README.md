@@ -19,7 +19,7 @@ claude plugin marketplace add agentxray-ops/agentxray-claude-plugin
 ```
 
 ```bash
-claude plugin install agentxray@agentxray
+claude plugin install agentxray-amazon-seller@agentxray
 ```
 
 **Claude (web, desktop, Cowork)**: add AgentXray from the Claude directory: https://claude.ai/directory/agentxray
@@ -37,7 +37,7 @@ The first time Claude uses it, you sign in to AgentXray and authorize Amazon on 
 | `amazon-daily-brief` | Today's orders, sales and ad spend in one paragraph |
 | `amazon-seller-start` | What AgentXray can do on your account and how to connect it |
 
-The server itself offers 56 read tools, 7 memory tools and 18 draft tools. The plugin lives in [`plugins/agentxray`](plugins/agentxray).
+The server itself offers 56 read tools, 7 memory tools and 18 draft tools. The plugin lives in [`plugins/agentxray-amazon-seller`](plugins/agentxray-amazon-seller).
 
 ## How it handles your account
 
