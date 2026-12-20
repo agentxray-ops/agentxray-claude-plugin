@@ -10,21 +10,13 @@ Ask in plain language:
 - "When do I need to reorder this SKU?"
 - "How is today going?"
 
-## Install
+## Get it
 
-**Claude Code**
+Add AgentXray from the Claude directory: https://claude.ai/directory/agentxray
 
-```bash
-claude plugin marketplace add agentxray-ops/agentxray-claude-plugin
-```
+Setup guide: https://agentxray.ai/connect/claude
 
-```bash
-claude plugin install agentxray-amazon-seller@agentxray
-```
-
-**Claude (web, desktop, Cowork)**: add AgentXray from the Claude directory: https://claude.ai/directory/agentxray
-
-The first time Claude uses it, you sign in to AgentXray and authorize Amazon on Amazon's own page. New accounts get a 14-day trial. Step-by-step guide: https://agentxray.ai/connect/claude
+The first time Claude uses it, you sign in to AgentXray and authorize Amazon on Amazon's own page. New accounts get a 14-day trial.
 
 ## Skills
 
@@ -42,7 +34,7 @@ The server itself offers 56 read tools, 7 memory tools and 18 draft tools. The p
 ## How it handles your account
 
 - **Read-only by default.** Drafting is a separate permission you choose on the consent screen.
-- **Drafts, not changes.** With drafting allowed, Claude can only file proposals: bids, budgets, negative keywords, prices, listing text and images. Nothing reaches Amazon until you approve it in the AgentXray app. The token Claude holds cannot approve.
+- **Drafts, not changes.** With drafting allowed, Claude can only file proposals: bids, budgets, negative keywords, prices, listing text and images. Nothing reaches Amazon until you approve it in the AgentXray app. Claude's connection cannot approve.
 - **Measured numbers only.** Every answer states where the number came from and what is missing. Gaps are reported, not estimated.
 - **No buyer personal data.** Orders are read by day and SKU, without buyer details.
 

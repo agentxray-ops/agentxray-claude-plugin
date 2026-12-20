@@ -9,7 +9,7 @@ AgentXray connects your Amazon Seller Central and Amazon Ads accounts to Claude,
 
 ## What is in this plugin
 
-- **The AgentXray remote server** (`.mcp.json`), the same server as the AgentXray connector in the Claude directory. Signing in uses Amazon's own authorization page; AgentXray never sees your Amazon password.
+- **The AgentXray server**, the same one as the AgentXray connector in the Claude directory. You authorize Amazon on Amazon's own page.
 - **Six skills** that tell Claude how to answer common seller questions with that data:
   - `amazon-profit-check`: real profit after fees, ad spend and product cost
   - `amazon-ppc-waste`: ad spend that does not come back, priced against your break-even
@@ -21,7 +21,7 @@ AgentXray connects your Amazon Seller Central and Amazon Ads accounts to Claude,
 ## How it behaves
 
 - **Read-only by default.** Drafting is a separate permission you choose on the consent screen.
-- **Drafts, not changes.** With drafting allowed, Claude can only file proposals (bids, budgets, negatives, prices, listing text). Nothing reaches Amazon until you approve it in the AgentXray app, and the token Claude holds cannot approve.
+- **Drafts, not changes.** With drafting allowed, Claude can only file proposals (bids, budgets, negatives, prices, listing text). Nothing reaches Amazon until you approve it in the AgentXray app, and Claude's connection cannot approve.
 - **Measured numbers only.** Every result says where the number came from and what is missing, instead of estimating.
 
 ## Requirements
