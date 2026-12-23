@@ -32,8 +32,8 @@ AgentXray connects your Amazon Seller Central and Amazon Ads accounts to Claude,
 
 ## Requirements
 
-An AgentXray account with Amazon Seller Central connected (Amazon Ads optional). New accounts get a 14-day trial. Setup guide: https://agentxray.ai/connect/claude
+An AgentXray account with Amazon Seller Central connected (Amazon Ads optional). New accounts get a 14-day trial. The setup guide is on the AgentXray website.
 
 ## Support
 
-info@avantaglobalgroup.com · Privacy: https://agentxray.ai/privacy
+info@avantaglobalgroup.com · The privacy policy is on the AgentXray website.
