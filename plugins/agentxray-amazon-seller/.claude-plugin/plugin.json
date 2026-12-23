@@ -1,7 +1,7 @@
 {
   "name": "agentxray-amazon-seller",
-  "displayName": "AgentXray — Amazon Seller Central & Ads MCP",
-  "version": "1.0.2",
+  "displayName": "AgentXray — Amazon Seller Central & Ads",
+  "version": "1.0.3",
   "description": "Ask Claude about your Amazon store with numbers from your own Seller Central and Amazon Ads accounts: real profit after fees and ads, wasted ad spend, broken listings, restock timing. Changes are drafts you approve in AgentXray.",
   "author": {
     "name": "AgentXray (Avanta Global EOOD)",
