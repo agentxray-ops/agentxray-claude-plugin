@@ -10,12 +10,18 @@ AgentXray connects your Amazon Seller Central and Amazon Ads accounts to Claude,
 ## What is in this plugin
 
 - **The AgentXray server**, the same one as the AgentXray connector in the Claude directory. You authorize Amazon on Amazon's own page.
-- **Six skills** that tell Claude how to answer common seller questions with that data:
+- **Twelve skills** that tell Claude how to answer common seller questions with that data:
   - `amazon-profit-check`: real profit after fees, ad spend and product cost
   - `amazon-ppc-waste`: ad spend that does not come back, priced against your break-even
   - `amazon-listing-fix`: suppressed, inactive or flagged listings and their fixes, plus an image review
   - `amazon-restock`: stock-out dates, reorder quantities, aging inventory and inbound shipments
   - `amazon-daily-brief`: how today went, in one paragraph
+  - `amazon-account-health`: Amazon's own rating, open problems and what Amazon asks you to fix, by due date
+  - `amazon-buy-box-price`: who holds the Buy Box, the price that wins it, and whether you can afford it
+  - `amazon-promotions`: coupons and deals running or scheduled, and whether a past one made money
+  - `amazon-keyword-gaps`: Brand Analytics terms you are missing or converting worse on than competitors
+  - `amazon-returns`: return rate, reasons and what refunds cost
+  - `amazon-change-results`: whether a price, bid or listing change worked, judged after 14 days
   - `amazon-seller-start`: what AgentXray can do on your account and how to connect it
 
 ## How it behaves

@@ -1,7 +1,7 @@
 {
   "name": "agentxray-amazon-seller",
-  "displayName": "AgentXray — Amazon Seller Central & Ads",
-  "version": "1.0.1",
+  "displayName": "AgentXray — Amazon Seller Central & Ads MCP",
+  "version": "1.0.2",
   "description": "Ask Claude about your Amazon store with numbers from your own Seller Central and Amazon Ads accounts: real profit after fees and ads, wasted ad spend, broken listings, restock timing. Changes are drafts you approve in AgentXray.",
   "author": {
     "name": "AgentXray (Avanta Global EOOD)",
@@ -20,7 +20,12 @@
     "ecommerce",
     "profit",
     "inventory",
-    "listings"
+    "listings",
+    "amazon-seller-central",
+    "acos",
+    "buy-box",
+    "amazon-brand-analytics",
+    "amazon-coupons"
   ],
   "repository": "https://github.com/agentxray-ops/agentxray-claude-plugin",
   "supportUrl": "https://agentxray.ai/support",

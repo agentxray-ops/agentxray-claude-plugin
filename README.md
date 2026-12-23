@@ -1,6 +1,6 @@
 # AgentXray for Claude — Amazon Seller Central & Amazon Ads
 
-A Claude plugin for Amazon sellers (FBA and FBM). It connects your own Amazon Seller Central and Amazon Ads accounts to Claude through the AgentXray remote MCP server, and adds six skills so Claude knows how to answer seller questions with your measured numbers.
+A Claude plugin for Amazon sellers (FBA and FBM). It connects your own Amazon Seller Central and Amazon Ads accounts to Claude through the AgentXray remote MCP server, and adds twelve skills so Claude knows how to answer seller questions with your measured numbers.
 
 Ask in plain language:
 
@@ -27,6 +27,12 @@ The first time Claude uses it, you sign in to AgentXray and authorize Amazon on 
 | `amazon-listing-fix` | Suppressed, inactive or flagged listings ranked by sales at risk, with a fix plan and an image review |
 | `amazon-restock` | Days of cover, stock-out dates, reorder quantity and date, inbound shipments, aging inventory |
 | `amazon-daily-brief` | Today's orders, sales and ad spend in one paragraph |
+| `amazon-account-health` | Amazon's Account Health rating, open problems and what Amazon asks you to fix, by due date |
+| `amazon-buy-box-price` | Who holds the Buy Box, the price that wins it, and whether your margin can afford it |
+| `amazon-promotions` | Coupons and deals running or scheduled, and whether a past promotion made money |
+| `amazon-keyword-gaps` | Brand Analytics search terms you are missing or converting worse on than competitors |
+| `amazon-returns` | Return rate per product, the reasons customers gave, and what refunds cost |
+| `amazon-change-results` | Whether a price, bid or listing change worked, judged by net contribution after 14 days |
 | `amazon-seller-start` | What AgentXray can do on your account and how to connect it |
 
 The server itself offers 56 read tools, 7 memory tools and 18 draft tools. The plugin lives in [`plugins/agentxray-amazon-seller`](plugins/agentxray-amazon-seller).
