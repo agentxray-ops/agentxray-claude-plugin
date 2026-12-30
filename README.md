@@ -1,6 +1,6 @@
 # AgentXray for Claude — Amazon Seller Central & Amazon Ads
 
-A Claude plugin for Amazon sellers (FBA and FBM). It connects your own Amazon Seller Central and Amazon Ads accounts to Claude through the AgentXray remote MCP server, and adds eighteen skills so Claude knows how to answer seller questions with your measured numbers.
+A Claude plugin for Amazon sellers (FBA and FBM). It connects your own Amazon Seller Central and Amazon Ads accounts to Claude through the AgentXray remote MCP server, and adds nineteen skills so Claude knows how to answer seller questions with your measured numbers.
 
 Ask in plain language:
 
@@ -24,6 +24,7 @@ The first time Claude uses it, you sign in to AgentXray and authorize Amazon on 
 |---|---|
 | `amazon-profit-check` | Net profit after Amazon fees, refunds, ad spend and product cost, per account and per SKU, from your settlement reports |
 | `amazon-ppc-waste` | Where an ad account of any size loses money: campaigns, targets and search terms that spend without paying back, against your own break-even ACoS |
+| `amazon-store-checkup` | Where to start in a store of any size: products losing money, listings that cannot be bought, lost Buy Box, reorders due, shipment claims, lost stock, review requests, housekeeping |
 | `amazon-ads-growth` | Where more budget or a higher bid would pay: campaigns that run out of budget, Top of Search, TACoS, Sponsored Brands and Display, hours, a first campaign |
 | `amazon-cash-payout` | Payout balance and what Amazon deducted, the next payouts, cash for the next stock order, all stores in one total, tax lines for the accountant |
 | `amazon-listing-fix` | Suppressed, inactive or flagged listings ranked by sales at risk, with a fix plan and an image review |

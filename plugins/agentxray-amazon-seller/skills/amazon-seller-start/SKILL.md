@@ -9,7 +9,7 @@ description: Get an Amazon seller started with AgentXray in Claude — what it c
 
 1. Call `what_can_you_do` and read its `narrative` field word for word.
 2. If it names something to connect (Seller Central or Amazon Ads), give that link before anything else. Connecting goes through Amazon's own authorization page.
-3. Offer to run one of its `first_questions`.
+3. Offer to run one of its `first_questions`. When the seller has no question of their own and asks where to start, call `get_store_checkup` and begin with what `start_here` lists.
 4. At the start of a later conversation, call `recall`, `get_follow_ups` and `get_my_changes`, so you know the seller's saved goals and rules, what is due, and which drafts are waiting for approval or still being measured.
 5. When the seller wants to come back to something on a date, or when a product's stock drops below a number, and this connection can save, set it with `schedule_follow_up`.
 
