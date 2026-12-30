@@ -1,6 +1,6 @@
 ---
 name: amazon-profit-check
-description: Work out what an Amazon seller actually made — net profit after Amazon referral and FBA fees, refunds, ad spend and product cost — for the whole account or per SKU, from their own settlement reports. Use when an Amazon seller asks how much they really earned or made, whether they are profitable, their margin, which products lose money, or why the payout is lower than sales.
+description: Work out what an Amazon seller actually made — net profit after Amazon referral and FBA fees, refunds, ad spend and product cost — for the whole account or per SKU, from their own settlement reports. Use when an Amazon seller asks how much they really earned or made, whether they are profitable, their margin, or which products lose money.
 ---
 
 # Amazon profit check

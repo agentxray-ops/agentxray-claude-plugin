@@ -1,6 +1,6 @@
 # AgentXray for Claude — Amazon Seller Central & Amazon Ads
 
-A Claude plugin for Amazon sellers (FBA and FBM). It connects your own Amazon Seller Central and Amazon Ads accounts to Claude through the AgentXray remote MCP server, and adds sixteen skills so Claude knows how to answer seller questions with your measured numbers.
+A Claude plugin for Amazon sellers (FBA and FBM). It connects your own Amazon Seller Central and Amazon Ads accounts to Claude through the AgentXray remote MCP server, and adds eighteen skills so Claude knows how to answer seller questions with your measured numbers.
 
 Ask in plain language:
 
@@ -23,7 +23,9 @@ The first time Claude uses it, you sign in to AgentXray and authorize Amazon on 
 | Skill | Use it for |
 |---|---|
 | `amazon-profit-check` | Net profit after Amazon fees, refunds, ad spend and product cost, per account and per SKU, from your settlement reports |
-| `amazon-ppc-waste` | Search terms, ad groups and products that spend without paying back, against your own break-even ACoS; TACoS |
+| `amazon-ppc-waste` | Where an ad account of any size loses money: campaigns, targets and search terms that spend without paying back, against your own break-even ACoS |
+| `amazon-ads-growth` | Where more budget or a higher bid would pay: campaigns that run out of budget, Top of Search, TACoS, Sponsored Brands and Display, hours, a first campaign |
+| `amazon-cash-payout` | Payout balance and what Amazon deducted, the next payouts, cash for the next stock order, all stores in one total, tax lines for the accountant |
 | `amazon-listing-fix` | Suppressed, inactive or flagged listings ranked by sales at risk, with a fix plan and an image review |
 | `amazon-restock` | Days of cover, stock-out dates, reorder quantity and date, inbound shipments, aging inventory |
 | `amazon-daily-brief` | Today's orders, sales and ad spend in one paragraph |

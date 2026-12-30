@@ -1,6 +1,6 @@
 ---
 name: amazon-listing-fix
-description: Find and fix problems on Amazon listings — suppressed, inactive or search-suppressed listings, missing attributes, policy and compliance flags, image issues — ranked by the sales at risk, with a fix checked against Amazon's product-type rules. Use when an Amazon seller asks why a listing is suppressed, inactive or not showing, what is wrong with their listings, or how to improve their product images.
+description: Find and fix problems on Amazon listings — suppressed, inactive or search-suppressed listings, missing attributes, policy and compliance flags, image issues — ranked by the sales at risk, with a fix checked against Amazon's product-type rules; also A+ content status and drafts, and variation families. Use when an Amazon seller asks why a listing is suppressed, inactive or not showing, what is wrong with their listings, how to improve their product images, which products have no A+ content, or how to combine sizes or colours into one listing.
 ---
 
 # Amazon listing fix
@@ -13,6 +13,8 @@ Amazon reports listing issues by code, spread over many pages of Seller Central.
 2. For the listing the seller cares about (or the top one), call `get_listing_fix_plan`. Explain each fix in plain words: which field, what value, and why Amazon wants it.
 3. If the question is about images, call `get_listing_images` and look at each picture. Report sizes, empty slots and anything Amazon flagged, then which of these jobs the images do: main image, what's in the box, the key difference, infographic, lifestyle, and an image answering the usual objection.
 4. If this connection has draft tools and the seller agrees, file the fix as a draft (`draft_listing_fixes`, `draft_listing_update` or `draft_image_swap`) and tell them to approve it in AgentXray. Never invent an image URL.
+5. For brand content, call `get_aplus_status`: it lists each A+ document with its status and the products that have none. `draft_aplus_content` drafts text modules for a product; a product shows one A+ document, so new content replaces what is there once Amazon approves it. Say that before drafting, and write only facts the listing already states.
+6. To put listings the seller already has on one page with a size or colour picker, or to add one to a family, use `draft_variation_family`.
 
 ## Reporting rules
 
